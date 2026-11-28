@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# Notebooks / editors / OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# NOTE: do NOT ignore *.pkl. The API needs credit_risk_model.pkl,
+# xgb_pipeline.pkl and best_threshold.pkl inside the repo to deploy.

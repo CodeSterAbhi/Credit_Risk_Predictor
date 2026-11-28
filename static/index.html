@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Credit Risk Predictor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow"></div>
+  <main class="wrap">
+    <header class="hero">
+      <span class="badge">XGBoost + SHAP</span>
+      <h1>Credit Risk <span>Predictor</span></h1>
+      <p>Enter the applicant's details to estimate the chance of default, and see exactly which factors drove the decision.</p>
+    </header>
+
+    <section class="grid">
+      <form id="form" class="card">
+        <h2>Applicant details</h2>
+        <div id="fields" class="fields"></div>
+        <p id="error" class="error" hidden></p>
+        <button id="submit" type="submit"><span>Analyse risk</span><i class="spinner"></i></button>
+      </form>
+
+      <aside class="card result">
+        <div id="placeholder" class="placeholder">
+          <div class="ring"></div>
+          <p>Your result will appear here.</p>
+        </div>
+
+        <div id="out" hidden>
+          <span id="verdict" class="verdict"></span>
+          <div class="prob"><span id="probValue">0.0</span><small>%</small></div>
+          <p class="muted">estimated probability of default</p>
+
+          <div class="meter"><div id="fill" class="fill"></div><div id="mark" class="mark"></div></div>
+          <div class="legend"><span>0%</span><span id="thLabel"></span><span>100%</span></div>
+
+          <h3>Why this result?</h3>
+          <p class="muted small">Red bars push the risk up, green bars pull it down.</p>
+          <ul id="factors" class="factors"></ul>
+        </div>
+      </aside>
+    </section>
+
+    <footer>Demo project. Predictions are for learning purposes, not financial advice.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

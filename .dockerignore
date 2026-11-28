@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.ipynb
+*.csv
+.git/
+.gitignore
+.env
+.vscode/
+.idea/

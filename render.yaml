@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: credit-risk-api
+    runtime: docker          # builds from the Dockerfile in the repo root
+    plan: free
+    healthCheckPath: /health
